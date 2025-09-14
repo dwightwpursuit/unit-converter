@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="converter-wrapper">
+        <h1>Unit Converter</h1>
+        <p>Convert between Kilometers and Miles</p>
+
+        <div class="input-group">
+            <input type="number" id="inputValue" placeholder="Enter a value...">
+            <select id="conversionType">
+                <option value="kmToMi">Kilometers → Miles</option>
+                <option value="miToKm">Miles → Kilometers</option>
+            </select>
+        </div>
+
+        <button id="convertBtn">Convert</button>
+
+        <p id="result">Result:</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
